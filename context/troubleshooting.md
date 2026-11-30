@@ -55,6 +55,9 @@ Start here when something does not work. Find the symptom, try the fix, and if i
 - `ZEROBOUNCE_API_KEY not found`: see the `.env` section above.
 - The verify script says the output file already exists: it never overwrites. Move or rename the old `-verified.csv`.
 - The verify script did nothing: with no flags it is a dry run on purpose. Claude will tell you the cost and ask before running it for real.
+- The verify script says `CERTIFICATE_VERIFY_FAILED` (or an old version just says `URLError`): Python on your machine cannot check HTTPS certificates. This happens with Python installed from python.org on a Mac. Open your `/Applications/Python 3.x` folder and double-click `Install Certificates.command`, then run the script again. Nothing was spent, no call got through.
+- The verify script says `STOPPED EARLY`: it hit an error that would repeat on every row (wrong API key, no credits left) or 3 failed calls in a row. It still saved the rows it checked. Fix the reason it printed, then run it again on the `-verified.csv` file, it only checks the rows that are left.
+- ZeroBounce answers `HTTP 403` with `error code: 1020`: that is their firewall, and it usually means a wrong or missing `ZEROBOUNCE_API_KEY`. Copy the key again from the ZeroBounce dashboard into `.env`.
 - A verifier says "catch-all": keep it out of the first send.
 - No emails found: that is normal for some companies. Do not guess an address. Try the company contact page, a different source, or skip the person.
 

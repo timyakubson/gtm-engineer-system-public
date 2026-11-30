@@ -40,7 +40,8 @@ Also run a **catch-all verifier** on the `catch-all` rows if you want to send to
    `python3 -I .claude/skills/verify-emails/scripts/verify_zerobounce.py <file>`
    Show the row count and estimated credits.
 3. Ask whether to check the balance, then run `--credits` if yes (a free call).
-4. Ask for approval, then verify 10 rows: add `--run --limit 10`. Show the mix of verified, catch-all, risky and invalid.
+   To test that the key and script work without spending anything, use ZeroBounce's sandbox addresses (`valid@example.com`, `invalid@example.com`, `catch_all@example.com` and others in their sandbox docs). They return fixed results and use no credits.
+4. Ask for approval, then verify 10 rows: add `--run --limit 10`. Show the mix of verified, catch-all, risky and invalid. If the script prints `STOPPED EARLY`, show the person the reason (usually a wrong key or no credits), fix it, then rerun on the `-verified.csv` file it wrote (only the unchecked rows are sent).
 5. If the mix looks sane, ask for approval for the rest and run `--run`.
 6. Statuses written to `email_status`: `verified`, `catch-all`, `risky`, `invalid`, `unverified` (a call failed, retry later). Do-not-mail, abuse and spamtrap results are saved as `invalid` and must never be sent to or re-added.
 7. Build the send list: only rows with `email_status = verified`. Save it as `clients/<client>/lists/<date>-send-list.csv`. Catch-all and risky stay out of the first send. Report the counts and the share removed.
