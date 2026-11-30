@@ -49,6 +49,8 @@ Read CLAUDE.md, then help me set up. I am a beginner. Run these in order and ask
 | Any time | `setup-obsidian` | Your second brain in `brain/` |
 | Any time | `skill-audit` | Quarterly cleanup of your skills |
 
+Every week: `/update-from-tim` brings Tim's latest skills and context into your repo without touching your clients or your own edits (or set it up as a weekly scheduled task, see `context/staying-up-to-date.md`).
+
 Every session: `/catch-up` or `/client` to start, `/handoff` to end. Use `context/skill-routing.md` when you are unsure which skill to run, and `context/troubleshooting.md` when something does not work.
 
 Each client can use a different email sequencer or LinkedIn tool. You choose per client when you run `new-client`, and it is recorded in `clients/<client>/tools.md`.
@@ -68,6 +70,7 @@ context/
   troubleshooting.md          what to do when something does not work
   replay-louis-session.md     do everything Louis showed, in order, with checks
   shared-repo-workflow.md     working with other people in one repo
+  staying-up-to-date.md       get Tim's weekly updates into your repo (/update-from-tim or a scheduled task)
   cost-table.md               what tools cost, and the per-client cost ledger
   whimsical-process-map-homework.md   the process-map homework
   recommended-skills.md       outside skills mentioned in the sessions, not installed
@@ -79,7 +82,7 @@ clients/
   example-co/                 a made up, finished example (strategy, handoff, call note, tools)
   example-ledger-co/          a second made up example, partly done, with different tools
   wrenfield-search/ brightkiln-systems/ marlowe-hale-advisory/   three anonymized examples based on real engagements, with different tools
-.claude/commands/             /client /catch-up /handoff /offer /report /find-skills
+.claude/commands/             /client /catch-up /handoff /offer /report /find-skills /update-from-tim
 .claude/skills/               one folder per skill (plus the Obsidian pack and Humanizer)
 examples/ outputs/            sample CSVs and scratch space
 ```
