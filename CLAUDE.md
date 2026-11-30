@@ -223,7 +223,7 @@ Something not working? Read `context/troubleshooting.md` before asking for help.
 | `cohort-databases` | Unlock GTME | Filters the free cohort databases (coach.unlockgtme.com/downloads) to your ICP |
 | `playbooks/hormozi-wiki/` | cdeistopened | Offer, lead gen and sales frameworks as reading material. No licence file; included by Tim's decision, see `THIRD_PARTY_NOTICES.md` |
 | `contact-data` | Unlock GTME | Free-first path to real emails and phones, paid only with approval |
-| `verify-emails` | Unlock GTME | Verifies emails (free route with Reoon, or your own ZeroBounce key), builds the verified send list |
+| `verify-emails` | Unlock GTME (Reoon API route by Szymon Kądzielawa) | Verifies emails (free route with Reoon, Reoon API with your own key, or your own ZeroBounce key), builds the verified send list |
 | `clay-table-planner` | Tim Yakubson | Plans a Clay table with Input, Clay Action, Output before building |
 | `load-sequencer` | Unlock GTME | 12 point pre-send gate, import file or paused campaign, never starts sending |
 | `sync-calls` | Unlock GTME | Call recorder (Fathom recommended) to `clients/<slug>/calls/` and proposed `client.md` updates |

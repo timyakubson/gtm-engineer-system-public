@@ -14,7 +14,7 @@ No verified status, no send. Verification is cheaper bought directly with the pe
 
 ## Rules
 
-1. Read `clients/<client>/tools.md` and `STACK.md` for the verifier (the client file wins). Default is ZeroBounce, key `ZEROBOUNCE_API_KEY` in `.env`. If the person uses another verifier, export the CSV from it and use Step 6 instead.
+1. Read `clients/<client>/tools.md` and `STACK.md` for the verifier (the client file wins). Default is ZeroBounce, key `ZEROBOUNCE_API_KEY` in `.env`. Reoon with an API key uses `verify_reoon.py` and `REOON_API_KEY` (see "Reoon API route"). If the person uses another verifier, export the CSV from it and use Step 6 instead.
 2. **The key goes in `.env`, never in the chat.** If it is missing, tell them how to add it and stop.
 3. **Approval gate.** Verification spends credits. Show: rows to check, estimated credits (about 1 per email, check their plan), and the balance if they are happy for the free balance call. Ask for a clear yes. Test on 10 rows first, show the result mix, ask again, then run the rest.
 4. Never overwrite the input file. The script writes `<name>-verified.csv`.
@@ -30,6 +30,16 @@ Tim's recommendation in the walkthrough video: start with **Reoon** (https://www
 1. Student: open Reoon, upload `clients/<client>/lists/<date>-contacts.csv`, download the results CSV.
 2. Run `python3 -I .claude/skills/verify-emails/scripts/import_reoon.py <contacts.csv> <reoon-results.csv>`. It adds `email_status` and writes `<name>-verified.csv`. It prints every Reoon status it saw, so check the mapping against what Reoon shows you. It was tested on invented files only.
 3. Continue from the send list step below. Only `verified` goes out.
+
+## Reoon API route (paid plan or AppSumo deal, key `REOON_API_KEY`)
+
+If `STACK.md` or `tools.md` says Reoon with an API key, use the bundled script instead of the CSV upload. Same safe defaults and same steps as below, only the script name changes:
+
+- Dry run: `python3 -I .claude/skills/verify-emails/scripts/verify_reoon.py <file>`
+- Balance (free call): add `--credits`. It shows daily credits (reset every day) and instant credits (do not expire). Reoon spends daily credits first.
+- 10 row test: `--run --limit 10`, then `--run` for the rest, each only after a clear yes.
+- Mode is `power` by default (full SMTP check). `--mode quick` is shallower, never build a send list from it alone.
+- If a list is bigger than the daily credits left, offer to split it across days so instant credits are kept as a reserve.
 
 Also run a **catch-all verifier** on the `catch-all` rows if you want to send to them later. Catch-alls accept any address, so an ordinary verifier cannot tell if the person exists. Keep them out of the first send either way.
 

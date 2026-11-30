@@ -65,7 +65,7 @@ Rules that go with it:
 - Mobiles: one provider is enough to start.
 
 ### Email verification
-- Free start: Reoon (https://www.reoon.com/email-verifier/, up to 600 free verifications a month, bulk CSV upload; lifetime deal at https://appsumo.com/products/reoon-email-verifier/). Use `import_reoon.py` in `verify-emails` to bring its results back in. Also use a catch-all verifier for catch-all rows.
+- Free start: Reoon (https://www.reoon.com/email-verifier/, up to 600 free verifications a month, bulk CSV upload; lifetime deal at https://appsumo.com/products/reoon-email-verifier/). Use `import_reoon.py` in `verify-emails` to bring its results back in, or, with an API key (paid plan or the AppSumo deal), `verify_reoon.py` with `REOON_API_KEY` in `.env`. Also use a catch-all verifier for catch-all rows.
 - Or buy directly (for example ZeroBounce) and connect it with your own API key. Tim's point: verifying inside Clay costs roughly 3 to 4 times the direct price.
 - No verified status, no send. Catch-all handling belongs to the deliverability session.
 
