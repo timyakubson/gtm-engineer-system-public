@@ -19,6 +19,9 @@ clients/*/calls/.last-sync
 # Cohort-only downloaded databases, never commit or share
 data/
 
+# update-from-tim scratch copies of Tim's files (the report itself is kept)
+outputs/update-from-tim/
+
 # Call proposals hold other people's words until reviewed
 clients/*/calls/proposed-updates.md
 

@@ -204,6 +204,7 @@ Run these in order, using the skill for each named in brackets:
 - Do the one thing you came to do.
 - End with **`/handoff`**: write what was done, decisions made, the next 3 things to do, and any open questions, into `HANDOFF.md` plus a dated entry in `sessions/`.
 - Use **`/init`** the first time you open any new or unfamiliar repo, it digests what's inside before you touch anything.
+- Once a week, run **`/update-from-tim`** (or let the weekly scheduled task do it) to bring in Tim's latest skills and context. It never touches your clients or files you edited without asking. See `context/staying-up-to-date.md`.
 - Use **`/find-skills`** when you need a capability this repo doesn't have yet. It searches GitHub, shows the top 3 public options by stars, and only installs one after you approve it.
 
 ---
@@ -234,6 +235,7 @@ Something not working? Read `context/troubleshooting.md` before asking for help.
 | `setup-obsidian` | Unlock GTME | Install Obsidian and open `brain/` as your second brain |
 | `skill-audit` | Unlock GTME | Quarterly skill review: duplicates, unused, stale, risky |
 | `/catch-up` | Unlock GTME | Morning command: ranks what needs you across all clients |
+| `update-from-tim` / `/update-from-tim` | Unlock GTME | Weekly: brings Tim's new and updated system files into your private repo, merges files you edited with you, never touches your clients |
 | `playbooks/hafsa-khalid-copywriting.md` | Hafsa Khalid | Reading material: research-first copywriting, Segment/Message/Offer and testing rules. Feeds strategy and reporting. The `copywriter` skill follows Tim's method, not this playbook |
 | `new-client` | GTM List Lab | Interviews you or reads a site to build client.md |
 | `offer-builder` / `/offer` | GTM List Lab | Forces the offer into a cold-email-ready, risk-reversed shape |
