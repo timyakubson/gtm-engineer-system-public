@@ -15,8 +15,8 @@ Use these to shape questions, not to answer them. The candidate's scenario decid
 10. Evidence: timestamps for speed to owner, test rows for each branch, counts.
 
 ## Trap kinds to ask about
-- A field type that silently blanks a bad value, so the bad row looks clean.
-- The same person submitting twice within seconds, or from two addresses.
+- A field type that hides a bad value, so a bad row looks clean.
+- The same person or company submitting more than once.
 - A request that is support or a customer question, not a new lead.
 - A lead that belongs to an account someone already owns.
 - An owner who cannot take the lead right now.

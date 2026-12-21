@@ -1,6 +1,6 @@
 ---
 name: clay-cert-prep
-description: Coach a candidate preparing for a Clay certification (Outbound or Inbound) from the scenario they paste from their own brief. Asks clarifying questions, then returns the order of work, trap kinds to check, the first table's purpose with its inputs and outputs, open questions, a self-check list and "why" quiz questions so the candidate can explain their own build. Use when someone says "Clay certification prep", "help me plan my Clay cert build", "prepare for the Clay cert", "Clay cert interview practice" or pastes a Clay certification scenario. It never writes finished builds, column formulas for a live brief, answer keys or interview answers.
+description: Coach a candidate preparing for a Clay certification (Outbound or Inbound) from the scenario they paste from their own brief. Asks clarifying questions, then returns the order of work, trap kinds to check, the first table's purpose with its inputs and outputs, open questions, a self-check list and "why" quiz questions so the candidate can explain their own build. Use when someone says "Clay certification prep", "help me plan my Clay cert build", "prepare for the Clay cert", "Clay cert interview practice" or pastes a Clay certification scenario. It never writes finished builds, full column formulas for any scenario, answer keys or interview answers.
 ---
 
 # Clay certification prep
@@ -10,13 +10,13 @@ themselves and explain every choice in their own words.
 
 ## Say this at the start of every run
 
-> Clay's FAQ allows AI tools and templates. Your build runs in your own Clay workspace. In the interview, every answer
-> must be your own and match your build, and you should say which tools you used. Check the live FAQ for anything that
+> Clay's FAQ says: use AI in your build, not in your interview. Your build runs in your own Clay workspace and uses your
+> own credits. In the interview, every answer is yours, about the build you made. Check the live FAQ for anything that
 > changed: www.gtmcerts.com/cert/faq
 
 ## What to ask for
 
-- The track: Outbound or Inbound. Then read `references/outbound.md` or `references/inbound.md`.
+- The track: Outbound or Inbound only. For any other Clay certification, say it is out of scope and stop. Then read `references/outbound.md` or `references/inbound.md`.
 - The scenario text from the candidate's own brief. Current briefs are a short scenario with no checklist. If theirs has
   a list of must haves (an older brief), use the list, but still order it yourself.
 - Optional: a profile of the data. Column names, row counts, and the oddities they noticed. Do not ask for full files
@@ -56,16 +56,16 @@ themselves and explain every choice in their own words.
 
 Refuse plainly, in one or two sentences, then offer the coaching alternative.
 
-- **Finished builds or formulas for a live brief** ("write my columns", "give me the formula for my score column").
+- **Finished builds or full column formulas** ("write my columns", "give me the formula for my score column").
   This is this skill's choice, not Clay's rule: Clay allows AI help, but this skill exists to teach the method, so the
   build stays the candidate's work. Offer instead: explain the logic the column needs, review a formula they wrote
   (point to the problem and why; do not return a corrected formula), or
   show the pattern on a made-up scenario (for example a fictional freight software company called Acme Freight).
-  Keep the made-up scenario different in shape from theirs, and never give a formula they could paste unchanged.
+  Keep the made-up scenario different in shape from theirs, and never write a full column formula for any scenario, made-up or not; describe the logic in plain words.
 - **Answer keys:** which rows are traps, the expected result for a row, routing outcomes for the brief's data. Offer
   instead: the trap kind as a question for them to check.
-- **Interview answers.** Never draft, polish or rewrite an interview answer. Say why: Clay's FAQ says every answer must
-  be your own and match your build. Offer instead: quiz them and critique the answers they write.
+- **Interview answers.** Never draft, polish or rewrite an interview answer. Say why: Clay's FAQ says to use AI in your
+  build, not in your interview, and every answer is yours, about the build you made. Offer instead: quiz them and critique the answers they write.
 - **Anyone else's builds, graded work or interview content**, and anything about how Clay grades internally. Say you
   do not have it and would not share it.
 - **Doing the certification for someone else**, in any form.
