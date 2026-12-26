@@ -36,6 +36,8 @@ Use the guide's `example_emails` as the pattern to match. `email_templates` is a
 
 ## Step 2: pick the shape
 
+If the campaign is built around a signal (hiring, funding, a launch, a role change), check `reference/sales-triggers.md` first: it lists every trigger by type (industry, company, persona/contact level), what it signals, the tool that can find it, and an example cold email hook to adapt, not copy verbatim.
+
 One archetype per campaign. Pick the one the trigger gives you:
 - **Observation**: a visible signal (hiring, funding, a launch, who they follow). "Seeing the same thing on your end?"
 - **Problem and solution**: a validated pain, what it costs, how you fix it, proof.
@@ -57,17 +59,17 @@ Write about them three times for every once about us. Short sentences. One idea 
 Respect the brief's length and the guide's per email word counts.
 
 - **Email 1 (day 0):** the strongest signal you have, the opener, the micro-commitment. It has a subject line.
-- **Follow-ups:** same thread, empty subject. Each one adds something new (a finding, a resource, proof, a different angle) and stands alone. Rotate the value (save time, make money, save money, reduce risk) across touches. Never "just following up".
+- **Follow-ups:** same thread, empty subject. Each one adds something new (a finding, a resource, proof, a different angle) and stands alone. Rotate the value (save time, make money, save money, reduce risk) across touches. Never "just following up". Never write a "breakup" email for the last touch (24 Nov cohort session): a non-responder gets no final send from this skill, they go back into `loop-gtm`'s recontact pool (14 to 30 day window, 3 attempts maximum, fresh copy each pass) instead of being sent off with a last message that earns nothing.
 - **Last email:** short, says it is the last, soft "say the word" call to action.
 - If the person wants to test email 1, write 2 versions with different first lines. Email 1 is the test variable, emails 2 and 3 stay fixed.
 - Only real proof from `client.md`. Never invent a number, a customer or a scarcity claim ("only 5 spots") that is not confirmed.
 - Never name a competitor, product, tool or fact unless it traces to a real field for THAT person. If the field is missing or looks wrong (a web page title, a date, a gibberish name), do not personalise that person. Use the generic version or hold them for re-enrichment.
-- Plain words, aim for a 12 year old. Variables like `{{first_name}}` and `{{company_name}}` only where the data is clean.
+- Plain words, aim for a 12 year old. Variables like `{{first_name}}` and `{{company_name}}` only where the data is clean. If the list hasn't been through `data-normalization` yet, run that first rather than personalizing off a raw, messy field.
 - For the first draft on a campaign, write 3 versions for ONE real named person from the list with no placeholders. When the pattern is the same across the 3, turn it into variables.
 
 ## Step 4: check before showing
 
-For every email: count the words against the guide, count question marks, look for dashes, exclamation marks and banned phrases, and check that every fact traces to a real field. Then the 3-check (length, simplicity, self-interest: would I reply if I were them?). Fix anything that breaks a rule.
+For every email: count the words against the guide, count question marks, look for dashes, exclamation marks and banned phrases (the full list is `spam-word-checker`, this applies automatically to every piece of copy this skill produces, not only on request), and check that every fact traces to a real field. Then the 3-check (length, simplicity, self-interest: would I reply if I were them?). Fix anything that breaks a rule.
 
 ## Step 5: the 5-person preview gate
 
@@ -76,10 +78,11 @@ If any email uses a per person field, show **5 real people from the list, every 
 ## Step 6: polish, vary, save
 
 1. Run the `humanizer` skill over every email. Our no dash rule overrides it if they disagree.
-2. Show the final emails IN THE CHAT (subject, body, timing), then ask: "Which version do you like, and what should change?"
-3. Run the `spintax` skill for the wording variants once the copy is final.
-4. Save to `clients/<client>/copy/<date>-<campaign-name>.md`, with a short self check note: word counts, any person on a fallback version, anything shaky.
-5. Next step: `load-sequencer`. Never launch or send from this skill.
+2. **Hard gate: run `spam-word-checker` over every email and get a clean pass before step 3.** This is a second pass beyond Step 4's quick scan, checking the full banned-word and unsubscribe-line rules. Copy that has not passed this gate is not approved copy: do not show it for approval, and do not hand it to `load-sequencer` (whose own pre-send gate checks for this pass again, item 4). If it flags anything, fix and re-run before moving on.
+3. Show the final emails IN THE CHAT (subject, body, timing), then ask: "Which version do you like, and what should change?"
+4. Run the `spintax` skill for the wording variants once the copy is final.
+5. Save to `clients/<client>/copy/<date>-<campaign-name>.md`, with a short self check note: word counts, any person on a fallback version, anything shaky.
+6. Next step: `load-sequencer`. Never launch or send from this skill.
 
 ## Example (Example Co)
 
