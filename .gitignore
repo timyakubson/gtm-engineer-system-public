@@ -35,3 +35,6 @@ clients/*/loop/
 .obsidian/cache
 brain/.obsidian/workspace*.json
 brain/.obsidian/cache
+
+# session-sync's cached "this repo is private" check, local only, never pushed
+.claude/.session-sync-private-ok

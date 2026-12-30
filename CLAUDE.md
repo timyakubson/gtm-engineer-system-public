@@ -206,6 +206,7 @@ Run these in order, using the skill for each named in brackets:
 - Use **`/init`** the first time you open any new or unfamiliar repo, it digests what's inside before you touch anything.
 - Once a week, run **`/update-from-tim`** (or let the weekly scheduled task do it) to bring in Tim's latest skills and context. It never touches your clients or files you edited without asking. See `context/staying-up-to-date.md`.
 - Use **`/find-skills`** when you need a capability this repo doesn't have yet. It searches GitHub, shows the top 3 public options by stars, and only installs one after you approve it.
+- Every new or resumed chat auto-backs up your uncommitted work to your private GitHub repo in the background (`session-sync`), so a compacted context window never loses what's already on disk. It never replaces `/handoff`, still write that at the end of a session.
 
 ---
 
@@ -245,6 +246,7 @@ Something not working? Read `context/troubleshooting.md` before asking for help.
 | `spintax` | Tim, adapted from growthenginenowoslawski/coldoutboundskills (MIT) | Adds wording variants for deliverability and checks every combination |
 | `campaign-report` / `/report` | GTM List Lab | Turns a campaign export into reply/meeting numbers plus next actions |
 | `handoff` / `/handoff` | GTM List Lab | Saves session context so nothing is lost between chats |
+| `session-sync` | Unlock GTME | Auto-backs up uncommitted work to your private GitHub repo on every chat start/resume, so a compacted context window never loses what's on disk |
 | `find-skills` / `/find-skills` | GTM List Lab | Finds and installs new public skills from GitHub, with your approval |
 | `connect-github` | GTM List Lab | Walks a beginner through Git/GitHub setup |
 | `connect-clay` | GTM List Lab | Installs and authenticates the Clay CLI |
