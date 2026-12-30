@@ -5,8 +5,8 @@
   python3 -I render_stack.py path/to/STACK.md
   python3 -I render_stack.py STACK.md -o out.html
 
-Groups the student's tools into the 10 categories every GTM engineer eventually needs (see
-SKILL.md), marks each one connected or "not yet", and flags the 5 mission-critical categories
+Groups the student's tools into the 11 categories every GTM engineer eventually needs (see
+SKILL.md), marks each one connected or "not yet", and flags the 6 mission-critical categories
 separately from the 5 that Clay itself can usually find or replace.
 
 This never calls a network and never reads anything but the one markdown file you point it at.
@@ -22,9 +22,12 @@ MISSION_CRITICAL = {
     "claude": "Claude / Claude Code",
     "crm": "CRM",
     "email_automation": "Email automation (sequencer)",
+    "domains_mailboxes": "Domains + mailboxes",
     "linkedin_automation": "LinkedIn automation",
     "email_finder": "Email finder",
 }
+
+MAILBOX_CALCULATOR_URL = "https://www.unlockgtme.com/free-cold-email-tools/mailbox-calculator"
 
 OTHER = {
     "email_verifier": "Email verifier",
@@ -39,11 +42,14 @@ OTHER = {
 CATEGORY_ALIASES = {
     "crm": "crm",
     "sequencer": "email_automation",
+    "domains and mailboxes": "domains_mailboxes",
     "linkedin tool": "linkedin_automation",
     "heyreach": "linkedin_automation",
     "contact data": "email_finder",
     "company and people data": "email_finder",
     "email verification": "email_verifier",
+    "catch-all verification": "catchall_verifier",
+    "catch-all verifier": "catchall_verifier",
     "clay": "clay",
 }
 
@@ -140,8 +146,14 @@ def build_html(rows, student_name=""):
         gap_line = (
             "Still missing, mission-critical: " + ", ".join(html.escape(x) for x in missing_critical) + "."
         )
+        if not is_connected(rows.get("domains_mailboxes")):
+            gap_line += (
+                ' Start with domains + mailboxes: use the free '
+                f'<a href="{MAILBOX_CALCULATOR_URL}">sending volume calculator</a> to work out how many '
+                "you actually need before buying any."
+            )
     else:
-        gap_line = "All 5 mission-critical tools are connected."
+        gap_line = "All 6 mission-critical tools are connected."
 
     if missing_other:
         extra_line = (
@@ -166,7 +178,7 @@ def build_html(rows, student_name=""):
   h1 {{ font-size:28px; margin:0 0 4px; }}
   .eyebrow {{ color:#1a73e8; font-weight:600; letter-spacing:.02em; text-transform:uppercase; font-size:12px; margin-bottom:8px; }}
   .section-label {{ margin:36px 0 14px; font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:#555; }}
-  .grid {{ display:grid; grid-template-columns:repeat(5,1fr); gap:14px; }}
+  .grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px; }}
   @media (max-width:800px) {{ .grid {{ grid-template-columns:repeat(2,1fr); }} }}
   .card {{ border-radius:14px; padding:16px; border:2px solid #e3e1dc; background:#fff; }}
   .card.connected {{ border-color:#b7e3c5; background:#f3fbf5; }}
@@ -184,6 +196,7 @@ def build_html(rows, student_name=""):
   .card-sub {{ font-size:12.5px; color:#666; }}
   .summary {{ margin-top:32px; padding:16px 18px; border-radius:12px; background:#f7f5f0; font-size:14px; line-height:1.6; }}
   .summary b {{ color:#c23f1a; }}
+  .summary a {{ color:#1a73e8; }}
   footer {{ margin-top:36px; font-size:12.5px; color:#888; }}
   footer a {{ color:#1a73e8; }}
 </style>
@@ -193,7 +206,7 @@ def build_html(rows, student_name=""):
     <div class="eyebrow">Unlock GTME | GTM Engineer Cohort</div>
     <h1>{title}</h1>
 
-    <div class="section-label">Mission-critical (need all 5 before a real campaign)</div>
+    <div class="section-label">Mission-critical (need all 6 before a real campaign)</div>
     <div class="grid">{mission_cards}</div>
 
     <div class="section-label">Everything else (Clay can usually find or replace these)</div>
@@ -241,8 +254,10 @@ def main():
     missing_critical = [label for key, label in MISSION_CRITICAL.items() if not is_connected(rows.get(key))]
     if missing_critical:
         print("Missing, mission-critical: " + ", ".join(missing_critical))
+        if not is_connected(rows.get("domains_mailboxes")):
+            print(f"Domains + mailboxes missing: use the calculator at {MAILBOX_CALCULATOR_URL}")
     else:
-        print("All 5 mission-critical categories are connected.")
+        print("All 6 mission-critical categories are connected.")
 
 
 if __name__ == "__main__":
