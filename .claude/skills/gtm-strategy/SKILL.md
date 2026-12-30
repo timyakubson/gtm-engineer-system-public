@@ -9,7 +9,7 @@ description: >
 
 # GTM strategy (Phase 1)
 
-Nothing else gets built until `clients/<client>/strategy.md` is complete. This skill walks the five steps in order and saves each one as it is agreed. Read `CLAUDE.md` Phase 1 and `playbooks/hafsa-khalid-copywriting.md` first.
+Nothing else gets built until `clients/<client>/strategy.md` is complete. This skill walks the five steps in order and saves each one as it is agreed. Read `CLAUDE.md` Phase 1, `playbooks/hafsa-khalid-copywriting.md`, and `playbooks/gtm-strategy-masterclass.md` first. The masterclass playbook has Tim's own worked examples for each framework below (the Freight Flow positioning statement, the education-sector segmentation table, the SPICE and MEDDIC question banks, evidence tiers), plus the acronym glossary (TAM/SAM/SOM, CAC, LTV:CAC, NRR) useful when explaining why a number matters.
 
 ## Rules
 

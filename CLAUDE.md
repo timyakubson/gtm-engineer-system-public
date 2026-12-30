@@ -218,7 +218,7 @@ Something not working? Read `context/troubleshooting.md` before asking for help.
 |---|---|---|
 | `client.md` / `/client` | GTM List Lab | Loads a client's full context at session start (including `strategy.md`) |
 | `find-bucket` | Unlock GTME | Phase 0: identifies the bucket (A to D) and writes `BUCKET.md` |
-| `gtm-strategy` | Unlock GTME | Runs Phase 1 and writes `strategy.md` (research, segments, personas, positioning) |
+| `gtm-strategy` | Unlock GTME | Runs Phase 1 and writes `strategy.md` (research, segments, personas, positioning). Source material: `playbooks/gtm-strategy-masterclass.md` (Tim's full B2B GTM Strategy Masterclass, with worked examples for every framework used in Phase 1) |
 | `setup-stack` | Unlock GTME | Phase 0.5: records your tools (including the cohort free tools Clay, Cornersight, HeyReach, Twain, Loopster, Company Enrich) in `STACK.md` and sets up `.env` for keys |
 | `stack-infographic` | Unlock GTME | Turns `STACK.md` into an HTML infographic: 6 mission-critical categories (Claude, CRM, email automation, domains + mailboxes, LinkedIn automation, email finder) plus 5 Clay can usually find or replace (verifier, catch-all verifier, Clay, paid Clay, other), flags what's still missing; roadmap pages link a copy-paste prompt that runs it |
 | `inbox-deliverability` | Unlock GTME (checker by Andrew Luxem, MIT) | Domains, mailboxes and warmup with the community's InboxKit, then DNS, copy, bounce and blocklist checks |
