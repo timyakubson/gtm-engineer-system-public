@@ -220,7 +220,7 @@ Something not working? Read `context/troubleshooting.md` before asking for help.
 | `find-bucket` | Unlock GTME | Phase 0: identifies the bucket (A to D) and writes `BUCKET.md` |
 | `gtm-strategy` | Unlock GTME | Runs Phase 1 and writes `strategy.md` (research, segments, personas, positioning) |
 | `setup-stack` | Unlock GTME | Phase 0.5: records your tools (including the cohort free tools Clay, Cornersight, HeyReach, Twain, Loopster, Company Enrich) in `STACK.md` and sets up `.env` for keys |
-| `stack-infographic` | Unlock GTME | Turns `STACK.md` into an HTML infographic: 5 mission-critical categories (Claude, CRM, email automation, LinkedIn automation, email finder) plus 5 Clay can usually find or replace (verifier, catch-all verifier, Clay, paid Clay, other), flags what's still missing |
+| `stack-infographic` | Unlock GTME | Turns `STACK.md` into an HTML infographic: 6 mission-critical categories (Claude, CRM, email automation, domains + mailboxes, LinkedIn automation, email finder) plus 5 Clay can usually find or replace (verifier, catch-all verifier, Clay, paid Clay, other), flags what's still missing; roadmap pages link a copy-paste prompt that runs it |
 | `inbox-deliverability` | Unlock GTME (checker by Andrew Luxem, MIT) | Domains, mailboxes and warmup with the community's InboxKit, then DNS, copy, bounce and blocklist checks |
 | `mafia-offer` | Louis van Wyk (MIT) | Reframes the cold opener so the buyer feels chosen, runs before copy |
 | `cohort-databases` | Unlock GTME | Filters the free cohort databases (coach.unlockgtme.com/downloads) to your ICP |
