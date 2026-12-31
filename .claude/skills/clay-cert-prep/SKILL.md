@@ -1,6 +1,6 @@
 ---
 name: clay-cert-prep
-description: Coach a candidate preparing for a Clay certification (Outbound or Inbound) from the scenario they paste from their own brief. Asks clarifying questions, then returns the order of work, trap kinds to check, the first table's purpose with its inputs and outputs, open questions, a self-check list and "why" quiz questions so the candidate can explain their own build. Use when someone says "Clay certification prep", "help me plan my Clay cert build", "prepare for the Clay cert", "Clay cert interview practice" or pastes a Clay certification scenario. It never writes finished builds, full column formulas for any scenario, answer keys or interview answers.
+description: Coach a candidate preparing for a Clay certification (Outbound, Inbound, Paid ads, Account and lead scoring, or Territory planning) from the scenario they paste from their own brief. Asks clarifying questions, then returns the order of work, trap kinds to check, the first table's purpose with its inputs and outputs, open questions, a self-check list and "why" quiz questions so the candidate can explain their own build. Use when someone says "Clay certification prep", "help me plan my Clay cert build", "prepare for the Clay cert", "Clay cert interview practice" or pastes a Clay certification scenario. It never writes finished builds, full column formulas for any scenario, answer keys or interview answers.
 ---
 
 # Clay certification prep
@@ -16,7 +16,10 @@ themselves and explain every choice in their own words.
 
 ## What to ask for
 
-- The track: Outbound or Inbound only. For any other Clay certification, say it is out of scope and stop. Then read `references/outbound.md` or `references/inbound.md`.
+- The track: Outbound, Inbound, Paid ads, Account and lead scoring, or Territory planning. Then read the matching file:
+  `references/outbound.md`, `references/inbound.md`, `references/paid-ads.md`, `references/account-lead-scoring.md`,
+  or `references/territory-planning.md`. For any other Clay certification not yet covered, say so plainly and coach
+  from the general workflow below without a references file.
 - The scenario text from the candidate's own brief. Current briefs are a short scenario with no checklist. If theirs has
   a list of must haves (an older brief), use the list, but still order it yourself.
 - Optional: a profile of the data. Column names, row counts, and the oddities they noticed. Do not ask for full files
